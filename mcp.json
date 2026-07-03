@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "maze-connect": {
+      "type": "http",
+      "url": "https://connect.maze.co/mcp",
+      "_meta": {
+        "ideToolIconPath": "./assets/icon-mono.svg",
+        "ideToolIconRendersAsTemplate": true,
+        "ideToolTitles": {
+          "search": "Search research entities",
+          "get_user_details": "Get my user and teams",
+          "get_unmoderated_study": "Get unmoderated study contents",
+          "get_moderated_study": "Get moderated study contents",
+          "get_moderated_session": "Get one moderated interview session",
+          "get_ai_moderated_study": "Get AI-moderated study contents",
+          "get_ai_moderated_session": "Get one AI-moderated session",
+          "get_resource": "Read a maze reference resource (fallback)",
+          "submit_mcp_feedback": "Submit feedback about this MCP server"
+        }
+      }
+    }
+  }
+}
