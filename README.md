@@ -68,4 +68,4 @@ and send feedback to the Maze team. Every quote and finding links back to its so
 ## Support
 
 - Docs: https://help.maze.co/articles/3603930517-maze-mcp
-- Contact: support@maze.co
+- Contact: help@maze.design
